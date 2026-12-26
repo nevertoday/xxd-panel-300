@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 300"
-  short_description: "二值残印：只用纯黑纯白和误差扩散抖动，把主体从空白里挖成一枚衰减的小印章"
+  short_description: "快散开的黑影·误差扩散抖动·旧档案卡：只用纯黑纯白和误差扩散抖动，把主体从空白里挖成一枚衰减的小印章"
   default_prompt: "Use $xxd-panel-300 to turn my photo into Binary Seal artwork."

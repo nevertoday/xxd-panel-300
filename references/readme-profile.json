@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 300｜Binary Seal: keeps the photo and cuts its subject out of the blank as one small 1-bit archival seal — only pure black and pure white, with no grey, shadow or gradient, the form built from error-diffusion dither, changing pixel density and strong negative space so the figure seems to emerge from absence, its outline incomplete, dissolving and decaying at the edges like an old scan, lost signal or weathering — kept small, restrained, centred or slightly offset in extreme whitespace with no decoration, and a tiny archive number or page-like label in a small, low-resolution editorial type. Not game pixel art or a film-grain filter. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-300 or asks for a 1-bit dithered symbol, binary archive logo or negative-space bitmap seal from a photo.",
-  "short_description": "二值残印：只用纯黑纯白和误差扩散抖动，把主体从空白里挖成一枚衰减的小印章",
+  "short_description": "快散开的黑影·误差扩散抖动·旧档案卡：只用纯黑纯白和误差扩散抖动，把主体从空白里挖成一枚衰减的小印章",
   "zh-CN": {
-    "name": "二值残印",
+    "name": "快散开的黑影·误差扩散抖动·旧档案卡",
+    "old_name": "二值残印",
+    "open": "一只旧铁桶、一锅炒苦瓜，颜色抽干，背景清空，剩下一团快要散开的黑点，旁边压着几个小字。",
+    "points": [
+      {
+        "title": "边是散的",
+        "text": "花洒盘面上的出水孔一个个还在，边缘却散成了细点，落在喷头底下。水没开，倒像已经在洒了。",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "家常菜进了档案",
+        "text": "左边标着「No.027」的，是一堆黑白点子拼成的炒苦瓜，锅和铲都抹掉了。一盘下饭菜，忽然像个正经藏品。",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "只有黑白两色，灰从哪来？靠点的疏密：挤在一起就暗，撒开就亮，这叫「抖动」。提示词点名要的「误差扩散」是其中一种，点子散得自然，不排成整齐的格子。写的时候要管两头：一头禁掉灰阶和渐变，不然会变成普通黑白照；一头让轮廓局部消散，不然像剪下来的剪影。",
+    "trick_prompt": "主体孤立在大片空白中，纯黑白二值位图，用误差扩散抖动的疏密表现明暗，禁用灰阶渐变，轮廓局部散成细碎黑点。",
+    "when": "一件形状清楚的东西：旧工具、一顶帽子、一株植物。照片拍得平常也不要紧。",
     "tagline": "只用纯黑和纯白，把照片主体从空白里挖成一枚边缘衰减的小印章。",
     "look": "原照片保留；设计部分只有纯黑和纯白两种值，没有灰阶、阴影和渐变，形体完全靠误差扩散抖动、黑白颗粒的聚散和强烈的负形撑起，像从空白里被挖出来。轮廓可以不完整，边缘逐渐消散、衰减，像旧扫描、信号丢失或被时间风化。主体小而克制，居中或略偏，周围是大片空白，不加任何装饰，旁边一个极小的档案编号或页码式标记，字体细小、带低分辨率感。",
     "traits": ["纯黑纯白", "误差扩散", "负形挖空", "档案印章", "像素衰减"],
