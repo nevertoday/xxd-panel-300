@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 300｜Binary Seal: keeps the photo and cuts its subject out of the blank as one small 1-bit archival seal — only pure black and pure white, with no grey, shadow or gradient, the form built from error-diffusion dither, changing pixel density and strong negative space so the figure seems to emerge from absence, its outline incomplete, dissolving and decaying at the edges like an old scan, lost signal or weathering — kept small, restrained, centred or slightly offset in extreme whitespace with no decoration, and a tiny archive number or page-like label in a small, low-resolution editorial type. Not game pixel art or a film-grain filter. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-300 or asks for a 1-bit dithered symbol, binary archive logo or negative-space bitmap seal from a photo.",
+  "skill_description": "XXD Panel 300｜Scattering Shadow · Error-Diffusion Dither · Old Index Card: keeps the photo and cuts its subject out of the blank as one small 1-bit archival seal — only pure black and pure white, with no grey, shadow or gradient, the form built from error-diffusion dither, changing pixel density and strong negative space so the figure seems to emerge from absence, its outline incomplete, dissolving and decaying at the edges like an old scan, lost signal or weathering — kept small, restrained, centred or slightly offset in extreme whitespace with no decoration, and a tiny archive number or page-like label in a small, low-resolution editorial type. Not game pixel art or a film-grain filter. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-300 or asks for a 1-bit dithered symbol, binary archive logo or negative-space bitmap seal from a photo. Formerly Binary Seal.",
   "short_description": "快散开的黑影·误差扩散抖动·旧档案卡：只用纯黑纯白和误差扩散抖动，把主体从空白里挖成一枚衰减的小印章",
   "zh-CN": {
     "name": "快散开的黑影·误差扩散抖动·旧档案卡",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Binary Seal",
+    "name": "Scattering Shadow · Error-Diffusion Dither · Old Index Card",
+    "old_name": "Binary Seal",
+    "open": "An old iron bucket, a pan of stir-fried bitter melon: the colour is drained, the background cleared, leaving a cluster of black dots on the verge of scattering, with a few tiny characters beside it.",
+    "points": [
+      {
+        "title": "The edges scatter",
+        "text": "In the showerhead image, every spray hole is still there, but the edge breaks into fine dots that fall beneath it. The water is off, yet it looks as if it's already spraying.",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "A home-cooked dish enters the archive",
+        "text": "On the left, “No.027” sits beside a heap of stir-fried bitter melon made from black and white dots; the wok and spatula have both been wiped away. A dish that goes well with rice suddenly looks like a proper artefact.",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "With only black and white, where does the grey come from? From how tightly the dots are packed: bunched together, they look dark; spread out, they look light. That's called “dithering”. The prompt calls for “error diffusion”, one kind of dithering that scatters the dots naturally instead of lining them up in a neat grid. Keep an eye on two things as you write: ban grey tones and gradients, or it will turn into an ordinary monochrome image; let parts of the outline dissolve, or it will look like a cut-out silhouette.",
+    "trick_prompt": "The subject isolated in a large expanse of blank space, a pure one-bit black-and-white bitmap, light and shade shown by the density of error-diffusion dithering, no grey tones or gradients, parts of the outline dissolving into fine scattered black dots.",
+    "when": "Something with a clear shape: an old tool, a hat, a plant. It's fine if the photo looks ordinary.",
     "tagline": "Uses only pure black and pure white to cut the subject of your photo out of the blank as a small, fading seal.",
     "look": "Your photo stays; the design uses just two values, pure black and pure white, with no grey, shading or gradient, so the form is built entirely from error-diffusion dither, gathering and scattering specks and strong negative space, as if carved out of emptiness. The outline may be incomplete, its edges thinning and decaying like an old scan, a lost signal or weathering. The subject is small and restrained, centred or slightly off, in wide empty space with no decoration, beside a tiny archive number or page-style mark in a small type with a low-resolution feel.",
     "traits": ["Pure black and white", "Error diffusion", "Negative-space cut", "Archive seal", "Pixel decay"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "二値の残印",
-    "tagline": "純粋な黒と白だけで、写真の主役を余白からくり抜き、縁が薄れていく小さな印にします。",
+    "name": "散りかけた黒い影・誤差拡散ディザリング・古い記録カード",
+    "old_name": "二値の残印",
+    "open": "古い鉄桶が1つ、ゴーヤ炒めがひと鍋あります。色を抜き、背景を消すと、散りかけた黒い点のかたまりと、その脇に置かれた小さな文字だけが残ります。",
+    "points": [
+      {
+        "title": "縁が散っている",
+        "text": "シャワーヘッドの穴は1つずつ残っていますが、縁は細かな点になって、ヘッドの下へ落ちています。水は出ていないのに、もう水が降り注いでいるようです。",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "いつものおかずが収蔵品に",
+        "text": "左側に「No.027」と記された絵は、白黒の点で組み立てたゴーヤ炒めです。鍋とへらは消えていて、ご飯のおかずが、急にきちんとした収蔵品のように見えます。",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "白と黒の2色だけで、灰色はどう作るのでしょう。点の密度で表します。点が集まると暗く、散ると明るくなります。これが「ディザリング」です。プロンプトで指定している「誤差拡散」はその一種で、点が自然に散り、きれいな格子には並びません。書くときは2つのことを押さえます。灰色やグラデーションを禁止しないと、普通の白黒写真になってしまいます。輪郭を部分的に消さないと、切り抜いたシルエットのようになります。",
+    "trick_prompt": "主役を広い余白の中に単独で配置。純白と純黒だけの二値ビットマップ。誤差拡散ディザリングの点の密度で明暗を表現し、グレーやグラデーションは禁止。輪郭の一部を細かな黒い点に散らす。",
+    "when": "形がはっきりしたものなら、古い道具、帽子、植物など。写真が平凡でもかまいません。",
+    "tagline": "純黒と純白だけで写真の主役を余白から切り抜き、縁が散っていく小さな印に仕上げます。",
     "look": "元の写真は残し、デザイン部分は純粋な黒と白の二値だけで、グレー、陰影、グラデーションはありません。形はすべて誤差拡散のディザ、黒白の粒の集まりと散らばり、強い抜きの形で成り立ち、空白からくり抜かれたように見えます。輪郭は欠けていてもよく、縁は古いスキャン、信号の欠落、時間による風化のように薄れ、崩れていきます。主役は小さく控えめで、中央か少しずらして置かれ、まわりは装飾のない広い余白で、低解像度の感触がある小さな書体で、ごく小さな記録番号やページ番号のような印が添えられます。",
-    "traits": ["純粋な黒と白", "誤差拡散", "抜きの形", "アーカイブの印", "ピクセルの減衰"],
+    "traits": ["純黒と純白", "誤差拡散", "余白の切り抜き", "古い記録カードの印", "ピクセルの減衰"],
     "good": [
       "形がシンプルでシルエットのはっきりした主役：鳥、瓶、塔、人の横顔",
       "明暗がきれいに分かれる写真：白い壁の前の人、雪の中の木、空を背にした建物",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "이진 잔인",
-    "tagline": "순수한 검정과 흰색만으로 사진 속 주인공을 빈 공간에서 파내어, 가장자리가 스러지는 작은 인장으로 만듭니다.",
+    "name": "흩어지는 검은 점 · 오차 확산 디더링 · 오래된 기록 카드",
+    "old_name": "이진 잔인",
+    "open": "낡은 철제 양동이 하나, 여주 볶음 한 냄비. 색은 빠지고 배경은 비워져, 금방이라도 흩어질 듯한 검은 점무리가 남아요. 옆에는 작은 글씨 몇 자가 있어요.",
+    "points": [
+      {
+        "title": "가장자리가 흩어져요",
+        "text": "샤워 헤드의 물구멍은 하나하나 그대로인데, 가장자리는 잔점으로 흩어져 헤드 아래쪽에 퍼져 있어요. 물은 틀지 않았는데 벌써 뿌려지는 것 같아요.",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "집밥이 기록물로",
+        "text": "그림 왼쪽 아래에 'No.027'이라고 적혀 있어요. 흑백 점들로 이뤄진 여주 볶음만 남고 냄비와 주걱은 지워졌어요. 늘 먹던 반찬 한 접시가 갑자기 귀한 소장품처럼 보여요.",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "검정과 흰색 두 가지뿐인데 회색은 어디서 올까요? 점의 촘촘함으로 표현해요. 모여 있으면 어둡고, 흩어지면 밝아요. 이걸 '디더링'이라고 해요. 프롬프트에서 지정한 '오차 확산'은 그중 한 방식이에요. 점이 자연스럽게 퍼져 반듯한 격자로 늘어서지 않아요. 쓸 때는 두 가지를 챙겨요. 회색조와 그라데이션을 금지하지 않으면 평범한 흑백 사진이 돼요. 윤곽을 군데군데 흩어 놓지 않으면 오려낸 실루엣처럼 보여요.",
+    "trick_prompt": "주인공이 넓은 여백 안에 홀로 놓인 모습, 순수 흑백 이진 비트맵, 오차 확산 디더링의 점 간격으로 명암 표현, 회색조와 그라데이션 금지, 윤곽 일부가 잘게 흩어진 검은 점으로 풀어짐",
+    "when": "형태가 분명한 물건에 써요. 낡은 도구, 모자 하나, 식물 한 포기처럼요. 사진이 평범하게 찍혔어도 괜찮아요.",
+    "tagline": "순수한 검정과 순수한 흰색만 써서 사진 속 주인공을 빈 여백에서 파내고, 가장자리가 흩어지는 작은 도장으로 만들어요.",
     "look": "원본 사진은 남기고, 디자인 부분은 순수한 검정과 흰색 두 값만 쓰며 회색, 음영, 그라데이션이 없습니다. 형태는 오차 확산 디더링, 흑백 입자의 모임과 흩어짐, 강한 네거티브 형태만으로 만들어져 빈 공간에서 파낸 것처럼 보입니다. 윤곽은 불완전해도 되고, 가장자리는 오래된 스캔, 신호 손실, 세월의 풍화처럼 옅어지고 무너집니다. 주인공은 작고 절제되어 가운데나 살짝 비켜 놓이고, 주변은 장식 없는 넓은 여백이며, 저해상도 느낌의 작은 서체로 아주 작은 기록 번호나 쪽 번호 같은 표시가 붙습니다.",
-    "traits": ["순수한 흑백", "오차 확산", "네거티브 파내기", "아카이브 인장", "픽셀 감쇠"],
+    "traits": ["순수 흑백", "오차 확산", "네거티브 스페이스 컷아웃", "기록물 도장", "픽셀 감쇠"],
     "good": [
       "형태가 간결하고 실루엣이 분명한 주인공: 새, 병, 탑, 사람의 옆모습",
       "명암이 깨끗하게 갈리는 사진: 흰 벽 앞의 사람, 눈밭의 나무, 하늘을 배경으로 한 건물",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "الختم الثنائي",
-    "tagline": "لا يستعمل إلا الأسود الخالص والأبيض الخالص ليقتطع العنصر الرئيسي من الفراغ ختماً صغيراً يتلاشى.",
+    "name": "نقاط سوداء متلاشية · تنقيط مع انتشار الخطأ · بطاقة أرشيفية قديمة",
+    "old_name": "الختم الثنائي",
+    "open": "دلو حديدي قديم وقدر فيه قرع مرّ مقلي. أُزيلت الألوان وأُفرغت الخلفية، ولم يبقَ سوى كتلة من النقاط السوداء تكاد تتناثر، وبجوارها بضع كلمات صغيرة.",
+    "points": [
+      {
+        "title": "حوافّ تتناثر",
+        "text": "في صورة رأس الدش، ما زالت ثقوب خروج الماء ظاهرة واحداً واحداً، لكن حافته تتفتت إلى نقاط دقيقة أسفله. لم يُفتح الماء، ومع ذلك يبدو كأنه يتناثر بالفعل.",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "طبق منزلي في الأرشيف",
+        "text": "في صورة القرع المرّ، كُتب على اليسار «No.027»، وبجواره كومة من القرع المرّ مؤلفة من نقاط سوداء وبيضاء، وقد مُحيت المقلاة والملعقة. طبق يُؤكل مع الأرز صار فجأة قطعةً من مقتنيات أرشيفية.",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "من أين يأتي الرمادي إذا كان هناك الأسود والأبيض فقط؟ من تفاوت كثافة النقاط: حين تتزاحم تبدو داكنة، وحين تتباعد تبدو فاتحة. هذا هو «التنقيط» (dithering). و«انتشار الخطأ» الذي يحدده الموجّه نوع منه؛ فتتوزع النقاط بشكل طبيعي ولا تصطف في مربعات منتظمة. عند صياغة الموجّه، ينبغي الانتباه إلى أمرين: منع استخدام درجات الرمادي والتدرجات اللونية، وإلا بدت النتيجة كصورة عادية بالأبيض والأسود؛ وجعل أجزاء من المحيط تتلاشى، وإلا بدا الشكل كأنه صورة ظلية مقصوصة.",
+    "trick_prompt": "عنصر منفرد وسط مساحة واسعة فارغة، رسم نقطي ثنائي خالص بالأبيض والأسود، إظهار الفاتح والداكن بكثافة النقاط المتفاوتة بالتنقيط مع انتشار الخطأ، منع استخدام درجات الرمادي والتدرجات اللونية، تلاشي أجزاء من المحيط إلى نقاط سوداء دقيقة.",
+    "when": "شيء ذو شكل واضح: أداة قديمة، قبعة، أو نبتة. لا بأس إن بدت الصورة عادية.",
+    "tagline": "يحوّل الصورة إلى ختم صغير تتلاشى حوافه، مستخدماً الأسود الخالص والأبيض الخالص فقط لاقتطاع العنصر من المساحة الفارغة.",
     "look": "تبقى صورتك، ولا يستعمل التصميم إلا قيمتين: الأسود الخالص والأبيض الخالص، بلا رمادي ولا تظليل ولا تدرج، فيُبنى الشكل كله من تنقيط انتشار الخطأ وتجمّع النقاط وتبعثرها ومساحة سالبة قوية، كأنه حُفر من العدم. قد يكون الخط الخارجي ناقصاً، وتخفّ حوافه وتتحلل كمسح ضوئي قديم أو إشارة مفقودة أو أثر تعرية. العنصر صغير ومنضبط، في الوسط أو منحرف قليلاً، وسط فراغ واسع بلا زخرفة، وبجانبه رقم أرشيفي صغير جداً أو علامة كرقم صفحة بخط صغير فيه إحساس الدقة المنخفضة.",
-    "traits": ["أسود وأبيض خالصان", "انتشار الخطأ", "حفر بالمساحة السالبة", "ختم أرشيفي", "تلاشي البكسل"],
+    "traits": ["أسود وأبيض خالصان", "انتشار الخطأ", "تفريغ المساحة السلبية", "ختم أرشيفي", "تلاشي البكسلات"],
     "good": [
       "أشكال بسيطة بظل واضح: طائر، زجاجة، برج، شخص من الجانب",
       "صور ينفصل فيها الضوء عن الظل بوضوح: شخص أمام جدار أبيض، شجرة في الثلج، مبنى على خلفية السماء",

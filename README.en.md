@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 300｜Binary Seal
+# XXD Panel 300｜Scattering Shadow · Error-Diffusion Dither · Old Index Card
 
 **Uses only pure black and pure white to cut the subject of your photo out of the blank as a small, fading seal.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+An old iron bucket, a pan of stir-fried bitter melon: the colour is drained, the background cleared, leaving a cluster of black dots on the verge of scattering, with a few tiny characters beside it.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-02.png" alt="The edges scatter"><br><strong>The edges scatter</strong><br>In the showerhead image, every spray hole is still there, but the edge breaks into fine dots that fall beneath it. The water is off, yet it looks as if it's already spraying.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-03.png" alt="A home-cooked dish enters the archive"><br><strong>A home-cooked dish enters the archive</strong><br>On the left, “No.027” sits beside a heap of stir-fried bitter melon made from black and white dots; the wok and spatula have both been wiped away. A dish that goes well with rice suddenly looks like a proper artefact.</td>
+  </tr>
+</table>
+
+**Steal this trick:** With only black and white, where does the grey come from? From how tightly the dots are packed: bunched together, they look dark; spread out, they look light. That's called “dithering”. The prompt calls for “error diffusion”, one kind of dithering that scatters the dots naturally instead of lining them up in a neat grid. Keep an eye on two things as you write: ban grey tones and gradients, or it will turn into an ordinary monochrome image; let parts of the outline dissolve, or it will look like a cut-out silhouette.
+
+Copy this line:
+
+> The subject isolated in a large expanse of blank space, a pure one-bit black-and-white bitmap, light and shade shown by the density of error-diffusion dithering, no grey tones or gradients, parts of the outline dissolving into fine scattered black dots.
+
+**When to use it:** Something with a clear shape: an old tool, a hat, a plant. It's fine if the photo looks ordinary.
+
+**Formerly:** Binary Seal<br>**Keywords:** Pure black and white · Error diffusion · Negative-space cut · Archive seal · Pixel decay
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 300 prompt.
 
-- **What it looks like:** Your photo stays; the design uses just two values, pure black and pure white, with no grey, shading or gradient, so the form is built entirely from error-diffusion dither, gathering and scattering specks and strong negative space, as if carved out of emptiness. The outline may be incomplete, its edges thinning and decaying like an old scan, a lost signal or weathering. The subject is small and restrained, centred or slightly off, in wide empty space with no decoration, beside a tiny archive number or page-style mark in a small type with a low-resolution feel.
-- **Keywords:** Pure black and white · Error diffusion · Negative-space cut · Archive seal · Pixel decay
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
